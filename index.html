@@ -1,19 +1,108 @@
 <html>
-  <head>
-    <style>
-      .header {
-        background:brown;
-        height:70px;
-        width:100%;
-        text-align:center;
-        font-family:Arial, serif;
-        font-size:50px;
-        font-weight:bold;
-        color:pink;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="header">Портфоліо</div>
-  </body>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Портфоліо</title>
+  <style>
+    body {
+      font-family: Arial, serif;
+      background: pink;
+      margin: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .header {
+      background: brown;
+      height: 70px;
+      line-height: 70px;
+      width: 100%;
+      text-align: center;
+      font-size: 50px;
+      font-weight: bold;
+      color: pink;
+      border-radius: 12px;
+    }
+
+    .main-box {
+      background: brown;
+      border-radius: 12px;
+      padding: 15px 25px 25px 25px;
+    }
+
+    .inner {
+      text-align: center;
+      color: pink;
+      font-size: 16px;
+      font-style: italic;
+      margin-bottom: 18px;
+    }
+
+    .content {
+      display: flex;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .photo {
+      width: 150px;
+      min-height: 190px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: pink;
+      color: brown;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .info {
+      flex: 1;
+      background: pink;
+      color: brown;
+      border-radius: 12px;
+      padding: 18px 22px;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .footer {
+      background: brown;
+      color: pink;
+      text-align: center;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">Портфоліо</div>
+
+  <div class="main-box">
+    <div class="inner">Be someone you are proud of.</div>
+    
+    <div class="content">
+      <div class="photo">МІСЦЕ ДЛЯ ФОТО</div>
+      
+      <div class="info">
+        <div><strong>Ім'я та прізвище:</strong> Луєнко Анастасія Юріївна</div>
+        <div><strong>Дата народження:</strong> 08.01.2010</div>
+        <div><strong>Місце навчання:</strong> Міський ліцей, 2 лінгвістичний</div>
+        <div><strong>Сфери інтересів:</strong> малювання, мода, перегляд фільмів, вивчення англійської мови</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">2026 © Луєнко Анастасія</div>
+
+</body>
 </html>
