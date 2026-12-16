@@ -1,1 +1,115 @@
+<html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Моє захоплення — Малювання</title>
+  <style>
+    body {
+      font-family: Arial, serif;
+      background: pink;
+      margin: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
 
+    .header {
+      background: brown;
+      height: 70px;
+      line-height: 70px;
+      width: 100%;
+      text-align: center;
+      font-size: 40px;
+      font-weight: bold;
+      color: pink;
+      border-radius: 12px;
+    }
+
+    .main-box {
+      background: brown;
+      border-radius: 12px;
+      padding: 20px 25px 25px 25px;
+    }
+
+    .inner {
+      text-align: center;
+      color: pink;
+      font-size: 16px;
+      font-style: italic;
+      margin-bottom: 18px;
+    }
+
+    .text-card {
+      background: pink;
+      color: brown;
+      border-radius: 12px;
+      padding: 22px 26px;
+      font-size: 16px;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    .text-card p {
+      margin-top: 0;
+      margin-bottom: 14px;
+    }
+
+    .text-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .nav-box {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background: pink;
+      color: brown;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .back-btn:hover {
+      opacity: 0.9;
+    }
+
+    .footer {
+      background: brown;
+      color: pink;
+      text-align: center;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">Чому я люблю малювати</div>
+
+  <div class="main-box">
+    <div class="inner">Творчість — це спосіб говорити без слів.</div>
+
+    <div class="text-card">
+      <p>
+        Малювання для мене — це не просто хобі, а особливий світ, у якому можна вільно виражати свої думки, настрій та фантазії. Коли я беру в руки олівець або пензель, час ніби сповільнюється, а всі буденні турботи відходять на другий план. На чистому аркуші паперу можна створити власну реальність, де немає жодних обмежень.
+      </p>
+      <p>
+        Найбільше мені подобається сам процес перетворення звичайних ліній і плям на живий образ, пейзаж чи ескіз майбутнього вбрання. Малювання вчить помічати красу в дрібницях: у грі світла й тіні, у незвичних поєднаннях кольорів та гармонії форм. Кожна нова робота — це маленький експеримент і можливість краще пізнати себе.
+      </p>
+    </div>
+
+    <div class="nav-box">
+      <a href="index.html" class="back-btn">← Повернутися на головну</a>
+    </div>
+  </div>
+
+  <div class="footer">2026 © Луєнко Анастасія</div>
+
+</body>
+</html>
